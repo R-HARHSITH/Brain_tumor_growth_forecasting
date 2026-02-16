@@ -174,9 +174,10 @@ If you use this code in your research, please cite:
 - Ronneberger, O., Fischer, P., & Brox, T. (2015). "U-Net: Convolutional Networks for Biomedical Image Segmentation"
 - Schlemper, J., et al. (2019). "Attention U-Net: Learning Where to Look for the Pancreas"
 
-## Contact
+## Result
 
-For questions or collaborations, please reach out through GitHub issues or contact information provided in the repository profile.
+<img width="903" height="903" alt="image" src="https://github.com/user-attachments/assets/370eb8ee-1a08-433b-b454-7911b00e97e2" />
+
 
 ---
 
